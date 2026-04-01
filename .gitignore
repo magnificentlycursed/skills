@@ -36,6 +36,9 @@
 # Git worktrees — local only, not project source
 .worktrees/
 
+# Public keys — machine-specific, not project source
+*.pub
+
 # .claude/ — DO track these (if manually configured):
 #   .claude/settings.json         — Claude Code project settings
 #   .claude/settings.local.json is per-developer, ignore separately if needed
